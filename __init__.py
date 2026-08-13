@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
-# Bootstrap bundled library if not installed (e.g. HACS deployment)
-import importlib, sys, pathlib  # noqa: E401
+# The zhsunyco_esl library is vendored beside this file (see zhsunyco_esl/).
+# Make it importable as a top-level package, unless a real distribution is
+# already installed (which then takes precedence).
+import importlib.util, sys, pathlib  # noqa: E401
 if not importlib.util.find_spec("zhsunyco_esl"):
-    _whl = next(pathlib.Path(__file__).parent.glob("zhsunyco_esl-*.whl"), None)
-    if _whl:
-        sys.path.append(str(_whl))
+    sys.path.append(str(pathlib.Path(__file__).parent))
 
 import io
 import logging
