@@ -47,6 +47,14 @@ Supported element types: `text`, `multiline`, `icon` (MDI), `line`, `rectangle`,
 
 Sends an image file to the display with optional dithering.
 
+## 3D-printable mounting bracket
+
+The [`3d-print/`](3d-print/) folder contains a 3D-printable bracket for mounting the labels:
+
+- [`Zhsunyco_Bracket_40mm.stl`](3d-print/Zhsunyco_Bracket_40mm.stl) — 40 mm bracket
+
+Print it on any standard FDM printer (e.g. in PLA or PETG) and use it to mount a label on a wall or shelf.
+
 ## Installation
 
 Requires [HACS](https://hacs.xyz/docs/use/) (Home Assistant Community Store).
